@@ -1,2 +1,16 @@
-# projeto-notebooklm
-Criei um NotebookLM para um projeto do curso de GenIA e dados voltado para estudo de uma certificação da ANBIMA que eu gostaria de ter. Pedi para que atuasse como o meu mentor, me ensinando desde os conceitos básicos aos mais complexos. Alimentei com todo os tópicos que eu precisava saber, coloquei links de vídeos no YouTube e PDF da última prova.
+# Projeto - Assistente de Estudos com NotebookLM
+## Objetivo
+Criar um ambiente de estudo usando o NotebookLM para me preparar para uma certificação.
+## O que foi feito
+- Upload de PDFs
+- Links de vídeos do YouTube
+- Questões da última prova
+- Organização do conteúdo
+- Criação de flashcards
+- Criação de mapa mental
+
+## Resultado
+Utilizei a IA como mentor para explicar desde conceitos básicos até avançados.
+## Link do NotebookLM
+O projeto foi desenvolvido utilizando o NotebookLM.
+(Link disponível mediante solicitação, pois requer acesso à conta Google.)
